@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Advanced To-Do App</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Advanced To-Do App</h1>
+    <form id="todo-form" autocomplete="off">
+      <input id="task-input" type="text" placeholder="Enter your task..." required>
+      <select id="priority-input">
+        <option value="Medium">Medium</option>
+        <option value="High">High</option>
+        <option value="Low">Low</option>
+      </select>
+      <button type="submit">Add Task</button>
+    </form>
+    <input id="search-input" type="text" placeholder="Search tasks..." />
+
+    <section class="tasks">
+      <h2>Pending Tasks</h2>
+      <ul id="pending-list"></ul>
+    </section>
+    <section class="tasks">
+      <h2>Completed Tasks</h2>
+      <ul id="completed-list"></ul>
+    </section>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
